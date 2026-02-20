@@ -1160,6 +1160,10 @@ main {
   border-radius: 16px;
 }
 
+.gallery-avatar-box {
+  height: unset;    /* removes the old fixed 200px height */
+  aspect-ratio: 3 / 4;  /* enforces true 4:3 ratio */
+}
 /* NEW CSS - Replace the old block with this */
 /* Target both images AND videos */
 .gallery-avatar-box img,
